@@ -6,7 +6,7 @@ TinyGo target. TinyGo must be available on `PATH`.
 ## Install
 
 ```sh
-go install github.com/oxplot/tinygo-zed
+go install github.com/oxplot/tinygo-zed@latest
 ```
 
 ## Configure a project
