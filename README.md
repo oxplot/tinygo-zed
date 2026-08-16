@@ -3,6 +3,15 @@
 `tinygo-zed` configures Zed's native Go language server and project tasks for a
 TinyGo target. TinyGo must be available on `PATH`.
 
+It reads the selected target's metadata from TinyGo and configures `gopls` with
+the target-specific Go root, platform, and build tags. Hover documentation,
+completion, navigation, and diagnostics then understand TinyGo packages such as
+`machine` and target-specific names such as `machine.LED`.
+
+![Zed showing hover documentation for machine.LED on a Pico target](docs/images/tinygo-in-zed.png)
+
+*Zed's native Go tooling resolving TinyGo's `machine` package for a Pico target.*
+
 ## Install
 
 ```sh
@@ -40,3 +49,9 @@ tinygo-zed sync                Refresh settings after upgrading TinyGo
 
 The generated Zed tasks provide TinyGo build, test, size, allocation, and flash
 commands when supported by the selected target.
+
+![Zed task picker showing the generated TinyGo tasks for a Pico target](docs/images/tinygo-zed-tasks.png)
+
+*Target-aware TinyGo tasks in Zed's task picker.*
+
+See [TinyGo in Zed](https://blog.oxplot.com/tinygo-in-zed/) for the walkthrough.
