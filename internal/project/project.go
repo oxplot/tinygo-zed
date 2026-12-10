@@ -429,9 +429,10 @@ func MergeSettings(input []byte, info TargetInfo) ([]byte, error) {
 
 func goplsEnvironment(info TargetInfo) map[string]string {
 	environment := map[string]string{
-		"GOROOT": info.GOROOT,
-		"GOOS":   info.GOOS,
-		"GOARCH": info.GOARCH,
+		"GOROOT":      info.GOROOT,
+		"GOOS":        info.GOOS,
+		"GOARCH":      info.GOARCH,
+		"CGO_ENABLED": "1",
 	}
 	if info.GOARCH == "arm" && info.GOARM != "" {
 		environment["GOARM"] = info.GOARM
