@@ -13,9 +13,9 @@ import (
 	"strings"
 	"syscall"
 
-	"github.com/oxplot/tinygo-zed/internal/picker"
-	"github.com/oxplot/tinygo-zed/internal/project"
-	tinygopkg "github.com/oxplot/tinygo-zed/internal/tinygo"
+	"github.com/rahji/tinygo-zed/internal/picker"
+	"github.com/rahji/tinygo-zed/internal/project"
+	tinygopkg "github.com/rahji/tinygo-zed/internal/tinygo"
 	cli "github.com/urfave/cli/v3"
 )
 
