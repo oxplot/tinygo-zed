@@ -1,4 +1,4 @@
-module github.com/oxplot/tinygo-zed
+module github.com/rahji/tinygo-zed
 
 go 1.26.0
 
